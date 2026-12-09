@@ -1,0 +1,4 @@
+interface:
+  display_name: "RenderDoc Injection"
+  short_description: "Diagnose launcher handoffs and verify GPU captures"
+  default_prompt: "Use $renderdoc-injection to diagnose a RenderDoc connection and verify a capture."
